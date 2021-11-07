@@ -33,6 +33,7 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 - [ ] [Little Regie](https://lilregie.com/)
 - [ ] [Booking Rooster](https://www.bookingrooster.nz/)
 - [ ] [Humanitx](https://www.humanitix.com/)
+- [ ] [Eventbrite](https://www.eventbrite.com/)
 
 #### CRM
 
