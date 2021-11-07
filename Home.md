@@ -6,6 +6,7 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 - [Hackathon Planning Kit](https://hackathon-planning-kit.org/)
 - [The MLH Hackathon Organizer Guide](https://guide.mlh.io/)
 - [How to run a successful Hackathon](https://hackathon.guide/)
+- [The Event Professional’s Ultimate Guide to Productivity](https://www.eventbrite.com/blog/asset/event-professionals-productivity-guide/)
 
 #### Project Management
 
