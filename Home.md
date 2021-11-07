@@ -47,7 +47,8 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 
 #### Accounting
 
-- [ ] [Wave Financials](https://www.waveapps.com/)
+- [ ] [Everhour](https://everhour.com/) - Time tracking
+- [ ] [Wave Financials](https://www.waveapps.com/) - Accounting
 
 
 
