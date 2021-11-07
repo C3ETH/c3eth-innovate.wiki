@@ -10,3 +10,15 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 ### Tools
 
 - [MailChimp](https://mailchimp.com/)
+- [Typeform](https://www.typeform.com/)
+
+#### Learning Management System
+
+- [Instructure](https://www.instructure.com/en-au)
+- [OERu](https://oeru.org/)
+
+#### Event Registration
+
+- [Little Regie](https://lilregie.com/)
+- [Booking Rooster](https://www.bookingrooster.nz/)
+- [Humanitx](https://www.humanitix.com/)
