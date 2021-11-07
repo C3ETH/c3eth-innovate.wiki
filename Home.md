@@ -7,25 +7,47 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 - [The MLH Hackathon Organizer Guide](https://guide.mlh.io/)
 - [How to run a successful Hackathon](https://hackathon.guide/)
 
-### Tools
+#### Project Management
 
-- [MailChimp](https://mailchimp.com/)
-- [Typeform](https://www.typeform.com/)
-- [ZenHub](https://www.zenhub.com/)
-- [Zoom](https://zoom.us/)
-- [StreamYard](https://streamyard.com/)
+- [X] [ZenHub](https://www.zenhub.com/)
+
+#### Communications & Surveys
+
+- [X] [MailChimp](https://mailchimp.com/)
+- [X] [Typeform](https://www.typeform.com/)
+
+#### Video Streaming
+
+- [X] [Zoom](https://zoom.us/)
+- [ ] [StreamYard](https://streamyard.com/)
 
 #### Learning Management System
 
-- [Instructure](https://www.instructure.com/en-au)
-- [OERu](https://oeru.org/)
+- [ ] [Instructure](https://www.instructure.com/en-au)
+- [ ] [OERu](https://oeru.org/)
 
 #### Event Registration
 
-- [Little Regie](https://lilregie.com/)
-- [Booking Rooster](https://www.bookingrooster.nz/)
-- [Humanitx](https://www.humanitix.com/)
+- [ ] [Little Regie](https://lilregie.com/)
+- [ ] [Booking Rooster](https://www.bookingrooster.nz/)
+- [ ] [Humanitx](https://www.humanitix.com/)
 
-#### CRM & Accounting
+#### CRM
 
-- [Wave Financials](https://www.waveapps.com/)
+- [ ] [CiviCRM](https://civicrm.org/)
+- [ ] [vTiger](https://www.vtiger.com/)
+- [ ] [Hubspot](https://www.hubspot.com/products/crm)
+- [ ] [Pipedrive](https://www.pipedrive.com/)
+- [ ] [Instream](https://instream.io/en)
+- [ ] [Plantt](https://www.plantt.io/)
+- [ ] [Onehash](https://www.onehash.ai/)
+- [ ] [Monday.com](https://monday.com/lp/aw/crm-software)
+- [ ] [Perfexcrm](https://www.perfexcrm.com/)
+- [ ] [CapsuleCRM](https://capsulecrm.com/)
+
+#### Accounting
+
+- [ ] [Wave Financials](https://www.waveapps.com/)
+
+
+
