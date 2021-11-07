@@ -11,6 +11,9 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 
 - [MailChimp](https://mailchimp.com/)
 - [Typeform](https://www.typeform.com/)
+- [ZenHub](https://www.zenhub.com/)
+- [Zoom](https://zoom.us/)
+- [StreamYard](https://streamyard.com/)
 
 #### Learning Management System
 
