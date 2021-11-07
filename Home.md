@@ -10,6 +10,7 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 #### Project Management
 
 - [X] [ZenHub](https://www.zenhub.com/)
+- [ ] [Asana](https://asana.com/)
 
 #### Communications & Surveys
 
