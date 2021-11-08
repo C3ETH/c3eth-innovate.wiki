@@ -28,6 +28,7 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 
 - [ ] [Instructure](https://www.instructure.com/en-au)
 - [ ] [OERu](https://oeru.org/)
+- [ ] [Moodle](https://github.com/moodle/moodle)
 
 #### Event Registration
 
