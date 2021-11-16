@@ -13,6 +13,9 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 - [ ] [Github Projects (Beta)](https://docs.github.com/en/issues/trying-out-the-new-projects-experience)
 - [ ] [ZenHub](https://www.zenhub.com/)
 - [ ] [Asana](https://asana.com/)
+- [ ] [Airtable](https://www.airtable.com/)
+- [ ] [Notion](https://www.notion.so/)
+- [ ] [Craft](https://www.craft.do/)
 
 #### Communications & Surveys
 
