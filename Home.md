@@ -18,6 +18,8 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 
 - [X] [MailChimp](https://mailchimp.com/)
 - [X] [Typeform](https://www.typeform.com/)
+- [ ] [Sendgrid](https://sendgrid.com/solutions/email-marketing/)
+- [ ] [Twillo](https://www.twilio.com/)
 
 #### Video Streaming
 
