@@ -1,0 +1,60 @@
+#### Project Management
+
+- [ ] [Github Projects (Beta)](https://docs.github.com/en/issues/trying-out-the-new-projects-experience)
+- [ ] [ZenHub](https://www.zenhub.com/)
+- [ ] [Asana](https://asana.com/)
+- [ ] [Airtable](https://www.airtable.com/)
+- [ ] [Notion](https://www.notion.so/)
+- [ ] [Craft](https://www.craft.do/)
+
+#### Communications & Surveys
+
+- [X] [MailChimp](https://mailchimp.com/)
+- [X] [Typeform](https://www.typeform.com/)
+- [ ] [Sendgrid](https://sendgrid.com/solutions/email-marketing/)
+- [ ] [Twillo](https://www.twilio.com/)
+
+#### Video Streaming
+
+- [X] [Zoom](https://zoom.us/)
+- [ ] [StreamYard](https://streamyard.com/)
+
+#### Learning Management System
+
+- [ ] [Instructure](https://www.instructure.com/en-au)
+- [ ] [OERu](https://oeru.org/)
+- [ ] [Moodle](https://github.com/moodle/moodle)
+
+#### Event Registration
+
+- [ ] [Little Regie](https://lilregie.com/)
+- [ ] [Booking Rooster](https://www.bookingrooster.nz/)
+- [ ] [Humanitx](https://www.humanitix.com/)
+- [ ] [Eventbrite](https://www.eventbrite.com/)
+
+#### CRM
+
+- [ ] [CiviCRM](https://civicrm.org/)
+- [ ] [vTiger](https://www.vtiger.com/)
+- [ ] [Hubspot](https://www.hubspot.com/products/crm)
+- [ ] [Pipedrive](https://www.pipedrive.com/)
+- [ ] [Instream](https://instream.io/en)
+- [ ] [Plantt](https://www.plantt.io/)
+- [ ] [Onehash](https://www.onehash.ai/)
+- [ ] [Monday.com](https://monday.com/lp/aw/crm-software)
+- [ ] [Perfexcrm](https://www.perfexcrm.com/)
+- [ ] [CapsuleCRM](https://capsulecrm.com/)
+- [ ] [Wobaka](https://wobaka.com/)
+
+#### Accounting
+
+- [ ] [Everhour](https://everhour.com/) - Time tracking
+- [ ] [Wave Financials](https://www.waveapps.com/) - Accounting
+
+#### Misc
+
+- [ ] [Teamup](https://www.teamup.com/)
+- [ ] [Desygner](https://desygner.com/)
+
+
+
