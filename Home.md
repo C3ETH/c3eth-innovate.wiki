@@ -54,6 +54,7 @@ Welcome to the C3 ETH Spark wiki. The home for planning and running the Cardano 
 - [ ] [Monday.com](https://monday.com/lp/aw/crm-software)
 - [ ] [Perfexcrm](https://www.perfexcrm.com/)
 - [ ] [CapsuleCRM](https://capsulecrm.com/)
+- [ ] [Wobaka](https://wobaka.com/)
 
 #### Accounting
 
