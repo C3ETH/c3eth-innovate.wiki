@@ -49,6 +49,7 @@
 #### Accounting
 
 - [ ] [Everhour](https://everhour.com/) - Time tracking
+- [ ] [Timely](https://memory.ai/timely) - Time tracking
 - [ ] [Wave Financials](https://www.waveapps.com/) - Accounting
 
 #### Misc
